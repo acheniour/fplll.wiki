@@ -14,9 +14,8 @@ We intend to combine the coding sprint with the lattice meeting (to be confirmed
 
 ## Project Ideas
 
-*add your project ideas here*
-
-See also fplll project ideas for [lmonade GSoC 2015](http://wiki.lmona.de/get_involved/projects)
+- To add yout project idea, create a new issue, tag it with `fpllldays`
+- See also fplll project ideas for [lmonade GSoC 2015](http://wiki.lmona.de/get_involved/projects)
 
 ## Confirmed Attendees
 
