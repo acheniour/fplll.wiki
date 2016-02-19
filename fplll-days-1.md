@@ -12,11 +12,11 @@ The idea of fplll days is inspired by and might follow the format of [Sage Days]
 
 We intend to combine the coding sprint with the lattice meeting (to be confirmed), so we’d be looking at 3 days of coding plus 2 days of regular lattice meeting. We might organise one talk per coding day, to give people a reason to gather at a given time of the day, but the focus would be very much on working on fplll together.
 
-
-
 ## Project Ideas
 
-**Add your project ideas, with links to tickets here**
+*add your project ideas here*
+
+See also fplll project ideas for [lmonade GSoC 2015](http://wiki.lmona.de/get_involved/projects)
 
 ## Confirmed Attendees
 
