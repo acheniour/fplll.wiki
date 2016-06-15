@@ -1,6 +1,6 @@
 # The Platform
 
-Our Jenkins continuous integration system, hosted by Inria CI tests the library on the following systems:
+The Jenkins continuous integration system, hosted by [Inria CI](http://ci.inria.fr), tests the library on the following systems:
 * linux ubuntu 14.04 32 and 64 bit
 * fedora 4.4.3 64 bit
 * OS X Darwin 13.4
@@ -14,5 +14,6 @@ We also test manually on a ppc64le with gcc-5.3.
 
 # The Build Status
 The readme file has been edited to allow everyone to have the build's status.
-[![Build Status](https://ci.inria.fr/linbox/buildStatus/icon?job=FPLLL)](https://ci.inria.fr/linbox/job/FPLLL/) 
+[![Build Status](https://ci.inria.fr/linbox/buildStatus/icon?job=FPLLL)](https://ci.inria.fr/linbox/job/FPLLL/).
+
 By Clicking on the link, we have direct access to the jenkins platform. 
