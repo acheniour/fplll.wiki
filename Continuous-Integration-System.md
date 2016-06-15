@@ -1,6 +1,6 @@
 # The Platform
 
-The Jenkins continuous integration system, hosted by [Inria CI](http://ci.inria.fr), tests the library on the following systems:
+The Jenkins continuous integration system, hosted by [Inria CI](http://ci.inria.fr), tests the library fplll on the following systems:
 * linux ubuntu 14.04 32 and 64 bit
 * fedora 4.4.3 64 bit
 * OS X Darwin 13.4
