@@ -17,3 +17,7 @@ The readme file has been edited to allow everyone to have the build's status.
 [![Build Status](https://ci.inria.fr/linbox/buildStatus/icon?job=FPLLL)](https://ci.inria.fr/linbox/job/FPLLL/).
 
 By Clicking on the link, we have direct access to the jenkins platform. 
+
+A perfpublisher is available to parse the suite tests so that we have a test-report, an xml file, to figure out
+time compilation and time execution for each test, also available for benchmarking.
+ 
