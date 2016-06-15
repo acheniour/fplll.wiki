@@ -1,0 +1,14 @@
+Our Jenkins continuous integration system, hosted by Inria CI tests the library on the following systems:
+
+    linux ubuntu 14.04 32 and 64 bit
+    fedora 4.4.3 64 bit
+    OS X Darwin 13.4
+
+with the following compilers (when available)
+
+    gcc v4.8, 5.3, 6.1
+    clang v3.4
+    gcc frontend of clang 3.4 (on OS-X)
+    icpc
+
+We also test manually on a ppc64le with gcc-5.3.
