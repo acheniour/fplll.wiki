@@ -14,4 +14,5 @@ We also test manually on a ppc64le with gcc-5.3.
 
 # The Build Status
 The readme file has been edited to allow everyone to have the build's status.
-[![Build Status](https://ci.inria.fr/linbox/buildStatus/icon?job=FPLLL)](https://ci.inria.fr/linbox/job/FPLLL/) : FPLLL
+[![Build Status](https://ci.inria.fr/linbox/buildStatus/icon?job=FPLLL)](https://ci.inria.fr/linbox/job/FPLLL/) 
+By Clicking on the link, we have direct access to the jenkins platform. 
